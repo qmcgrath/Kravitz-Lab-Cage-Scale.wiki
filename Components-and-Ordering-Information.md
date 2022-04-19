@@ -27,7 +27,4 @@ https://www.adafruit.com/product/1781
 https://www.adafruit.com/product/380
 
 
-##PCB Parts
-
-
   
