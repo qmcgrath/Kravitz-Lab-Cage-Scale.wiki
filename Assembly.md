@@ -1,6 +1,8 @@
-*Create pcb as Eagle files direct. Helpful links. 
+(make video soon)
 
-*Solder short male headers into the Feather M0 Express. 
+* Create pcb as Eagle files direct. Helpful links. 
+
+* Solder short male headers into the Feather M0 Express. 
 *Solder female stacker headers in PCB. 
 *Solder short female headers in the OLED board. 
 *The four load cell wires must be spliced unto a 4 pin connector. Take care that the they are splice such that the r/w/b/g wires coorespond to the holes in the pcb. If using these two parts, the connections with be: 
