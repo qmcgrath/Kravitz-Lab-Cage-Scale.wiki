@@ -18,5 +18,15 @@ Splice by stripping a 4 mm portion of each wire. Slide the appropriate heat shri
 
 * If working, print all stl files, located in file repository. 
 * Carefully remove all stl file support. Take care to remove the supports underneath the load cell nest in the base. 
+* Disconnect circuitry for assembly. 
 * Sand sliding bottom lid if need be, for easy removal. 
-* Screw in Hx711. Pull very snug, but not with excessive force will damage the load cell. 
+* Screw in Hx711 to the base. Pull very snug, but not with excessive force will damage the load cell. 
+* Screw in the proximity sensor to the tube. 
+* Snap in the proximity sensor cover to the tube, taking care to cover the wires. 
+* Screw the tube to the Hx711, threading the end of the stemma wire through the hole in the base. 
+* Assuming window are now optimized. 
+* Connect the hx711 four pin to the two stacked boards. The Feather M0 will be on the bottom. 
+* Connect the stemma wire. 
+* Snap OLED screen into position (assuming this happened, or screw). 
+* Plug in the battery and slide in base lid. 
+* Flash code and follow calibration instructions. 
