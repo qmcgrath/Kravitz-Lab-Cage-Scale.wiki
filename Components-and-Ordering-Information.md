@@ -1,13 +1,13 @@
 ### Boards
 * Custom force PCB 
-* Load Cell (cant find straight bar 100 g straight bar) 
 * Monochrome 128x32 I2C OLED graphic display
 https://www.adafruit.com/product/931
 * Feather M0 Express
 https://www.adafruit.com/product/3403?gclid=CjwKCAjwu_mSBhAYEiwA5BBmf85mL3pEAFZKUIF8Ptju5fDiWEOZbTTE3o5lYlAlP1Sr-jnZAmwfphoCbG8QAvD_BwE
 * Adafruit VL6180X Time of Flight Distance Ranging Sensor (VL6180) - STEMMA QT (includes stemma) https://www.adafruit.com/product/3316 
 
-### Miscellaneous 
+### Other Components 
+* Load Cell (cant find straight bar 100 g straight bar) 
 * short male headers https://www.adafruit.com/product/3002
 * stacking female headers x2 https://www.adafruit.com/product/2830
 * Heat shrink https://www.amazon.com/560PCS-Heat-Shrink-Tubing-Eventronic/dp/B072PCQ2LW/ref=asc_df_B072PCQ2LW/?tag=hyprod-20&linkCode=df0&hvadid=198097502341&hvpos=&hvnetw=g&hvrand=10094202680869000782&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9022863&hvtargid=pla-385502389148&psc=1
