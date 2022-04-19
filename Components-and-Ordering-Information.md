@@ -1,0 +1,34 @@
+### Boards
+* Custom force PCB 
+* Load Cell (cant find straight bar 100 g straight bar) 
+* Monochrome 128x32 I2C OLED graphic display
+https://www.adafruit.com/product/931
+* Feather M0 Express
+https://www.adafruit.com/product/3403?gclid=CjwKCAjwu_mSBhAYEiwA5BBmf85mL3pEAFZKUIF8Ptju5fDiWEOZbTTE3o5lYlAlP1Sr-jnZAmwfphoCbG8QAvD_BwE
+
+
+### Miscellaneous 
+* short male headers https://www.adafruit.com/product/3002
+* stacking female headers x2 https://www.adafruit.com/product/2830
+* Heat shrink
+* microSD Card https://www.amazon.com/Micro-Center-Class-Memory-Adapter/dp/B07K81Z6DF/ref=sr_1_6?gclid=CjwKCAiAo4OQBhBBEiwA5KWu_39R_lORCyKPIP3MZq43QqjNEVaILxuu3cZSy_Ndotsc6T5lqW9cPRoCJ5wQAvD_BwE&hvadid=557502341440&hvdev=c&hvlocphy=9022885&hvnetw=g&hvqmt=b&hvrand=4609275298402497740&hvtargid=kwd-295528487740&hydadcr=920_1014953046&keywords=sd%2Bmicrosd%2Bcard&qid=1644252211&sr=8-6&th=1
+* BNC Female Header (optional x4)
+* switch 
+
+### Hardware
+* M1 x 10 mm (x6)
+* M3 x 20 mm (x4)
+
+### Batteries 
+* Lithium Ion Battery Pack - 3.7V 4400mAh (two pack, not yet)
+https://www.adafruit.com/product/354
+# Lithium Ion Cylindrical Battery - 3.7v 2200mAh (current)
+https://www.adafruit.com/product/1781
+* CR1220 12mm Diameter - 3V Lithium Coin Cell Battery - CR1220
+https://www.adafruit.com/product/380
+
+
+###PCB Parts
+
+
+  
