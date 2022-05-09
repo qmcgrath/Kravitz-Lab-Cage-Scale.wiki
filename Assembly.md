@@ -11,8 +11,8 @@
 3. Solder short female stacker headers in PCB. Make sure the opening is on the top and the coin cell is on the bottom. 
 4. Solder short female headers in the OLED board. 
 5. Now we will create the connection for the load cell. The four load cell wires must be spliced unto a 4 pin connector. Take care that the they are splice such that the r/w/b/g wires correspond to the holes in PCB. For me, the connections with be: 
-Load Cell Red = 
-Load Cell White = 
+Load Cell Red = stemma 
+Load Cell White = stemma 
 Load Cell Black = 
 Load Cell Green = 
 <img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/hx711Connections.jpeg" width="200">
