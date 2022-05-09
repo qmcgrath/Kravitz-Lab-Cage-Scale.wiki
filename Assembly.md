@@ -1,29 +1,46 @@
 (make video soon)
 
-* Create pcb as Eagle files direct. Helpful links. 
+1. Create pcb as Eagle files direct, using solder paste. For adding the coin cell, I just used a normal solder iron and not paste, as the pads are really big. Do the coin cell before adding headers. Add the four pin female connector.
 
-* Solder short male headers into the Feather M0 Express. 
-*Solder female stacker headers in PCB. 
-*Solder short female headers in the OLED board. 
-*The four load cell wires must be spliced unto a 4 pin connector. Take care that the they are splice such that the r/w/b/g wires coorespond to the holes in the pcb. If using these two parts, the connections with be: 
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/topFinishedBoard.jpg " width="200">
+
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/bottomBoard.jpg" width="200">
+
+2. The order for stacking is Feather on bottom, then custom PCB, then screen. (Feather and PCB can be interchanged, though.) If following this order, solder female stacker headers unto the feather. 
+
+3. Solder short female stacker headers in PCB. Make sure the opening is on the top and the coin cell is on the bottom. 
+4. Solder short female headers in the OLED board. 
+5. Now we will create the connection for the load cell. The four load cell wires must be spliced unto a 4 pin connector. Take care that the they are splice such that the r/w/b/g wires correspond to the holes in PCB. For me, the connections with be: 
 Load Cell Red = 
 Load Cell White = 
 Load Cell Black = 
 Load Cell Green = 
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/hx711Connections.jpeg" width="200">
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/4pin.png" width="200">
 
-Splice by stripping a 4 mm portion of each wire. Slide the appropriate heat shrink over one end. Twist wires together. Solder. Cover with heat shrink. 
+Splice by stripping a 4 mm portion of each wire. Slide the appropriately heat shrink over one end. Twist wires together. Solder. Cover with heat shrink. 
 
-* Connect the circuitry as demonstrated. (make circuit daigram). The proximity sensor connects to the stemma. The load cell connects to the 4 pin header, as described. The OLED can be plugged in the left corner of the PCB.
-*Flash example test code unto unhouse circuitry, to ensure performance. (must make)
+6. Connect the circuitry as shown, but with the feather plugged into the bottom. The proximity sensor connects to the stemma. The load cell connects to the 4 pin header, as described. The OLED can be plugged into corner of the PCB, make sure the SLA/SCL line up.
+*Flash example code unto unhouse circuitry, to ensure performance. The parameters dont matter, just ensure the prox sensor prints 255 - 0 based on proximity, the screen works, and the load cell changes when you bend it (gently). 
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/allGuts.jpg" width="200">
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/testGuts.jpeg "width="200">
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/screenStacked.jpg "width="200">
 
-* If working, print all stl files, located in file repository. 
-* Carefully remove all stl file support. Take care to remove the supports underneath the load cell nest in the base. 
-* Disconnect circuitry for assembly. 
-* Sand sliding bottom lid if need be, for easy removal. 
-* Screw in Hx711 to the base. Pull very snug, but not with excessive force will damage the load cell. 
-* Screw in the proximity sensor to the tube. 
-* Snap in the proximity sensor cover to the tube, taking care to cover the wires. 
-* Screw the tube to the Hx711, threading the end of the stemma wire through the hole in the base. 
+Take note of the hx711 orientation in which pressing down produces a screen print value, if the end with the wires is stationary. The screen will only print values if the load cell is being pressed in the correct direction. So you want it to print values when you are pressing down. Take note of which way the green arrow is pointing when this is true, for when you screw it in.  
+
+7. If working, print all stl files, located in file repository. 
+8. Carefully remove all stl file support. Take care to remove the supports underneath the load cell nest in the base. it can be tricky. 
+9. Disconnect circuitry for assembly. 
+10. Sand sliding bottom lid if need be, for easy removal. 
+11. Screw in Hx711 to the base with 2 m3 screws. Pull very snug, but not with excessive force because will damage the load cell. I typically put the wire end is in the back, as then there is no way the mouse can get to them. If this is the case, the green arrow will point down up. It can be tricky to make it fit. I normally screw in the m3 screws once so it is easier to screw when managing the hx711. I screw in the back on and make sure it grabs the hx711, it can take a couple attempts. Then once its grabbed I make sure the second one grabs as well, then alternate screwing them in until snug. 
+
+<img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/hx711Direction.jpg" width="200">
+
+
+* Screw in the proximity sensor to the tube with the m1 screw and the washer (for now). 
+* Screw in the proximity sensor cover to the tube, taking care to cover the wires (for now). The snaps dont work right now, so youll have to drill through the side wings into the tube. Then secure with washes. Make sure its pretty snug, I had a mouse undo them once. 
+ 
+* Screw the tube to the Hx711. 
 * Assuming window are now optimized. 
 * Connect the hx711 four pin to the two stacked boards. The Feather M0 will be on the bottom. 
 * Connect the stemma wire. 
