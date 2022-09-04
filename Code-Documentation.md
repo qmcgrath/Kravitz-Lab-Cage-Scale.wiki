@@ -8,7 +8,7 @@ Calling an official 'tare' on the load cell could cause long term accuracy effec
 ### Calibration logic: 
 Uses the raw values delivered by the scale divided by calibration factor. Because you set a known weight of 20 g on scale, it will take the average of ten readings and +- the calibration value respectfully.  
 
-Functions 
+### Functions 
 Basic scale functionality 
 Void startUp(); 
 Called often. Initializes the pins, serial port, sd card, load cells, prox sensor, and rtc. It also generates the file name and opens the file on the sd card to which data will be saved. It checks to see if settings exist on the sd card to use accordingly. Various other variables are set, such as start timers. 
@@ -23,7 +23,7 @@ A new calibration value is calculated, via the calibrate function. The old setti
 Void calibrate();
 Will inform the user for 5 seconds that they should places  20 g weight on the scale. The calibration factor will then be turned up or down until the average of ten readings is 19.95<20.05. One value must hit in this range three times in a row, or it will keep searching. It will either begin at 3500 or the previous calibration value (if one exists). There is probably a more accurate way to find this, such as having the user place multiple weights on, repeat the process, and find the slope of the curve. I also have code for that, this is just more user friendly. The value is printed on the screen. 
 
- Void start_up_ScreenTwo(); 
+Void start_up_ScreenTwo(); 
 Second start up menu that will always run. Opens settings and sets them accordingly, and then performs the only manual tare of the scale when it is placed in the cage. Will tell the user to keep their hands off. 
 
 void calcZeroAvg();
@@ -46,4 +46,7 @@ void error(uint8_t errno);
 Returned if there is an issue opening the sd card. 
 void getFilename(char *filename);
 Creates a data file name based on the scale Id, the date, and the existing files in the sd card (incrementing up if multiple files are created in the same day) 
+
+
+### Properties
 
