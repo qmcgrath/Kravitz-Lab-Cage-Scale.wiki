@@ -1,6 +1,7 @@
-1. Follow steps on assembly page. 
+Begin by following steps on assembly page. 
 
-# Quick Trouble Shooting: If the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device will connected via USB and watch the serial monitor for a helpful printout.
+# Quick Trouble Shooting: 
+If the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device will connected via USB and watch the serial monitor for a helpful printout.
 
 # Quick Start Instructions
 The screen will tell you to place your finger in front of the prox sensor if you want to recalibrate the device, or get a new calibration factor for the scale. You have five seconds to do so. 
