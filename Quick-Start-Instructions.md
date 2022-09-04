@@ -18,7 +18,7 @@ The scale will begin recording data and updating the display with the grams (oft
 
 Additional Notes: 
 For the first time using ScaleUpdatedInterface with a new SD card, the correct scale ID must be manually edited in the cpp file at the line indicated by 
-char scaleID = 'X' // For the first run MANUALLY SET TO CHOOSEN LETTER ID 
+"char scaleID = 'X' // For the first run MANUALLY SET TO CHOOSEN LETTER ID"
 After the first time running this code, the scale ID will be saved in the settings file of the SD card. The SD Card value will overwrite this line value in the code. 
 It is advised to let the scale warm up. If I have time, I let the scale run for ~10 mins and then restart and place it in the cage. If there isn't time, that's fine. 
 
