@@ -21,7 +21,7 @@ Load Cell Green = stemma black
 Splice by stripping a 4 mm portion of each wire. Slide the appropriately heat shrink over one end. Twist wires together. Solder. Cover with heat shrink. 
 
 6. Connect the circuitry as shown, but with the feather plugged into the bottom. The proximity sensor connects to the stemma. The load cell connects to the 4 pin header, as described. The OLED can be plugged into corner of the PCB, make sure the SLA/SCL line up.
-*Flash example code unto unhouse circuitry, to ensure performance. The parameters dont matter, just ensure the prox sensor prints 255 - 0 based on proximity, the screen works, and the load cell changes when you bend it (gently). 
+Flash code unto unhouse circuitry, to ensure performance. The code will enter taring mode, as it will not be able to find a settings file in the SD card. Simply ensure gently bending the load cell changes the tare value and the screen works. Obtaining a correct tare value before the load cell is screwed in is not possible. 
 <img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/allGuts.jpg" width="200">
 <img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/testGuts.jpeg "width="200">
 <img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/screenStacked.jpg "width="200">
@@ -32,7 +32,7 @@ Take note of the hx711 orientation in which pressing down produces a screen prin
 8. Carefully remove all stl file support. Take care to remove the supports underneath the load cell nest in the base. it can be tricky. 
 9. Disconnect circuitry for assembly. 
 10. Sand sliding bottom lid if need be, for easy removal. 
-11. Screw in Hx711 to the base with 2 m3 screws. Pull very snug, but not with excessive force because will damage the load cell. I typically put the wire end is in the back, as then there is no way the mouse can get to them. If this is the case, the green arrow will point down up. It can be tricky to make it fit. I normally screw in the m3 screws once so it is easier to screw when managing the hx711. I screw in the back on and make sure it grabs the hx711, it can take a couple attempts. Then once its grabbed I make sure the second one grabs as well, then alternate screwing them in until snug. 
+11. Screw in Hx711 to the base with 2 m3 screws. Pull very snug, but not with excessive force because will damage the load cell. I typically put the wire end in the back, as then there is no way the mouse can get to them. If this is the case, the green arrow will point down up. I normally screw in the m3 screws once so it is easier to screw when managing the hx711. Partially screw in one m3 screw. Once its grabs, I partially screw in the second screw. Then alternate screwing them in until snug. 
 
 <img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/hx711Direction.jpg" width="200">
 
@@ -46,4 +46,4 @@ Take note of the hx711 orientation in which pressing down produces a screen prin
 * Connect the stemma wire. 
 * Snap OLED screen into position (assuming this happened, or screw). 
 * Plug in the battery and slide in base lid. 
-* Flash code and follow calibration instructions. 
+* Properly follow screen instructions to begin a new calibration. 
