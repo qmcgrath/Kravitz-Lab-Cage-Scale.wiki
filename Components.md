@@ -1,5 +1,5 @@
 ### Boards
-* Custom force PCB 
+* Custom force PCB, files provided
 * Monochrome 128x32 I2C OLED graphic display
 https://www.adafruit.com/product/931
 * Feather M0 Express
