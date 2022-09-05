@@ -43,9 +43,9 @@ void updateDisplay();
 Updates the main values of the display which are grams (raw, inaccurate most of the time), range, the current average zero value, and cgrams (corrected grams: grams - current average zero)
 
 Functions for writing to the data file
-void CreateDataFile();
+- void CreateDataFile();
 Uses getFileName to safety create and open a unique csv file to store data for each scale run. 
-void writeHeader();
+- void writeHeader();
 Writes the column names to the sd card. Currently we keep track of a lot of variables: 
 MM: DD: YYYY hh: mm: ss, Seconds, filename, calibration factor, output_value, lux, range, grams, tareCount, weightAvg, zeroAvg, cgrams, currentMaxHist, batteryLevel")
 void WriteToSD();
