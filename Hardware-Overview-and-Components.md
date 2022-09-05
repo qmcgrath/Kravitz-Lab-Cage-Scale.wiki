@@ -11,6 +11,9 @@ https://www.adafruit.com/product/931
 https://www.adafruit.com/product/3403?gclid=CjwKCAjwu_mSBhAYEiwA5BBmf85mL3pEAFZKUIF8Ptju5fDiWEOZbTTE3o5lYlAlP1Sr-jnZAmwfphoCbG8QAvD_BwE
 * Adafruit VL6180X Time of Flight Distance Ranging Sensor (VL6180) - STEMMA QT (includes stemma) https://www.adafruit.com/product/3316 
 
+### PCB components 
+* get from robbie 
+
 ### Other Components 
 * Load Cell (cant find straight bar 100 g straight bar) 
 * short male headers https://www.adafruit.com/product/3002
