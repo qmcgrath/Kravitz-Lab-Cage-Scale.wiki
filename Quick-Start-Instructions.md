@@ -16,7 +16,7 @@ MM: DD: YYYY hh: mm: ss, Seconds, filename, calibration factor, output_value, lu
 You will be instructed to place the scale in the cage, and should do so promptly. The scale will perform its one and only manual hardware tare in 10 seconds. If the scale is not placed firmly in its location in the cage, this will cause incorrect readings. 
 The scale will begin recording data and updating the display with the raw gram reading (often incorrect as they are not zerod), the corrected grams (zeroed), the proximity senor range, and the current zeroing value. Monitor to make sure they seem logical. It may take awhile for the zero value to update (on the couple minutes time scale). 
 
-Note:It is advised to let the scale warm up. If possible, let the scale run for ~10 mins, restart, and then place it in the cage. 
+Note: It is advised to let the scale warm up. If possible, let the scale run for ~10 mins, restart, and then place it in the cage. 
 
 
 
