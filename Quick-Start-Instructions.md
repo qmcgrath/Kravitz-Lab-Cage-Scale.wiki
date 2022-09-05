@@ -1,8 +1,5 @@
 Begin by following steps on assembly page. 
 
-# Quick Trouble Shooting: 
-If the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device while connected via USB and watch the serial monitor for a helpful printout.
-
 # Quick Start Instructions
 A) Open the 'ScaleSetup" code. Note: The desired scale ID char must now be set manually!!! Have a 10,20,30,and 40 g weight ready. Flash the ScaleSetup code. Instructions will be printed on the screen. Place and take weights of the scale as prompted. When the word 'done' is printed on the screen, set up is finished correctly. An SD card with the scale ID and found calibration factor is now stored on the SD card. 
 
@@ -19,4 +16,7 @@ The scale will begin recording data and updating the display with the raw gram r
 Note: It is advised to let the scale warm up. If possible, let the scale run for ~10 mins, restart, and then place it in the cage. 
 
 
+
+# Quick Trouble Shooting
+I either case, if the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device while connected via USB and watch the serial monitor for a helpful printout.
 
