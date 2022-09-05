@@ -1,7 +1,7 @@
 # Code Documentation 
 ## Overall main code summary: 
 Readying a device requires flashing of two codes: 'set up' code and main functionality code. 
-Both sketches are available on Github. The setup code will allow easy assignment of a unique scale letter id and selected of a calibration factor - the most important variable to scale performance. The setup code will write a settings file to the SD card, which should be unique to each scale. The main functionality code allows for continuous monitoring of relative mouse location and grams recordings, while preserving battery life. All weight readings, tsimestamp, proximity readings, zero floors, and other important information are written to the SD card.
+Both sketches are available on Github. The setup code will allow easy assignment of a unique scale letter id and selected of a calibration factor - the most important variable to scale performance. The setup code will write a settings file to the SD card, which should be unique to each scale. The main functionality code allows for continuous monitoring of relative mouse location and grams recordings, while preserving battery life. All weight readings, timestamp, proximity readings, zero floors, and other important information are written to the SD card.
 
 ### Calibration logic / Setup Code: 
 Selecting the calibration factor for the scale is the key to accurate readings. The overall methodology includes performing linear regression on 4 known weight measurements, and then a fine tune cycle to 20 g (approx mouse weight). This is a intensive process that will be improved with further iterations. 
