@@ -1,6 +1,6 @@
 
 
-1. Construct PCB using Eagle files as outline. This is a helpful link for reflow instructions. https://www.build-electronic-circuits.com/reflow-soldering/
+1. Construct PCB using Eagle files as your guide. This is a helpful link for reflow instructions. https://www.build-electronic-circuits.com/reflow-soldering/
 
 <img src="https://github.com/qmcgrath/Kravitz-Lab-Cage-Scale/blob/main/Images/topFinishedBoard.jpg " width="200">
 
