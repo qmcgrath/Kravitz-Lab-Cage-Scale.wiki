@@ -18,5 +18,5 @@ Note: It is advised to let the scale warm up. If possible, let the scale run for
 
 
 # Quick Trouble Shooting
-I either case, if the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device while connected via USB and watch the serial monitor for a helpful printout.
+In either case, if the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device while connected via USB and watch the serial monitor for a helpful printout.
 
