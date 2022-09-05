@@ -1,7 +1,7 @@
 Begin by following steps on assembly page. 
 
 # Quick Trouble Shooting: 
-If the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device will connected via USB and watch the serial monitor for a helpful printout.
+If the screen doesnt get past the snow pixels, you most likely forget the sd card. Otherwise, flash the device while connected via USB and watch the serial monitor for a helpful printout.
 
 # Quick Start Instructions
 The screen will tell you to place your finger in front of the prox sensor if you want to recalibrate the device. If this is a first run or you wish to recalibrate the device, you should do so. You will have five seconds to do so. 
@@ -20,6 +20,6 @@ Additional Notes:
 For the first time using ScaleUpdatedInterface with a new SD card, the correct scale ID must be manually edited in the cpp file at the line indicated by 
 "char scaleID = 'X' // For the first run MANUALLY SET TO CHOOSEN LETTER ID"
 After the first time running this code, the scale ID will be saved in the settings file of the SD card. The SD Card value will overwrite this line value in the code. 
-It is advised to let the scale warm up. If I have time, I let the scale run for ~10 mins and then restart and place it in the cage. If there isn't time, that's fine. 
+It is advised to let the scale warm up. If I have time, I let the scale run for ~10 mins and then restart and place it in the cage. 
 
 
