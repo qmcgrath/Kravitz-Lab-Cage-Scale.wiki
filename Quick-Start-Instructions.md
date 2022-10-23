@@ -1,7 +1,7 @@
 Begin by following steps on assembly page. 
 
 # Quick Start Instructions
-A) Open the 'ScaleSetup" code. Note: The desired scale ID char must now be set manually!!! Have a 10,20,30,and 40 g weight ready. Flash the ScaleSetup code. Instructions will be printed on the screen. Place and take weights of the scale as prompted. When the word 'done' is printed on the screen, set up is finished correctly. An SD card with the scale ID and found calibration factor is now stored on the SD card. 
+A) Open the 'ScaleSetup" code. Note: The desired scale ID char must now be set manually. Flash the ScaleSetup code. Instructions will be printed on the screen. After the intial tare, you will be prompted to palce a 20 g weight on the scale. The scale will first run through a 'ballpark' loop to quickly get the general calibration factor value. Next, it will increment slowly to find the correct calibration factor. It will write the final scale ID and calibration factor to "settingsCal.txt" to the SD card.
 
 B) Running a data acquisition
 Flash the 'MainScaleFunctionality' code. 
